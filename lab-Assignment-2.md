@@ -24,6 +24,7 @@ Output:
 **Task 2: Support Vector Machine classification:**
 
 Code Snippet:
+![](https://github.com/Amulya0506/Python_CS5590/blob/master/Assignments/Lab%20Assignment%202/Documentation/Screen%20Shots/ques2_code_ss.png)
 
 Approach:
 
