@@ -36,6 +36,7 @@ As the data is linearly separated for iris dataset using linear kernel.
  Linear kernel SVM is a parametric model, an RBF kernel SVM is not. Accuracy depends on type of dataset and size of data. Also analyzed accuracy for digits data set. Accuracy for digits dataset using Linear kernel is 99.16% whereas using RBF kernel is 43.61%.
 
 Output:
+![](https://github.com/Amulya0506/Python_CS5590/blob/master/Assignments/Lab%20Assignment%202/Documentation/Screen%20Shots/ques2_op_ss.png)
 
 **Task 3: Implementing Natural Language Processing using NLTK package:**
 
