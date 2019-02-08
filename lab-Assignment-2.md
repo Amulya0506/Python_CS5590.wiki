@@ -37,6 +37,7 @@ As the data is linearly separated for iris dataset using linear kernel.
 
 Output:
 ![](https://github.com/Amulya0506/Python_CS5590/blob/master/Assignments/Lab%20Assignment%202/Documentation/Screen%20Shots/ques2_op_ss.png)
+![](https://github.com/Amulya0506/Python_CS5590/blob/master/Assignments/Lab%20Assignment%202/Documentation/Screen%20Shots/ques2_op2_ss.png)
 
 **Task 3: Implementing Natural Language Processing using NLTK package:**
 
