@@ -32,3 +32,11 @@ As the data is linearly separated for iris dataset using linear kernel.
 Output:
 
 **Task 3: Implementing Natural Language Processing using NLTK package:**
+
+Code Snippet:
+
+Approach:
+
+Imported the required resources from NLTK to perform NLP operations. Read the input text from file ‘input.txt’. For lemmatizing, tokenize the text into words and then apply lemmatize on each word. Applied the bigram on the input text. Calculated the bigram frequency using Counter() function. Top five bigrams are retrieved using most_common(). To retrieve sentences with most repeated bigrams list, if the word from most repeated bigrams present in for each sentence in sentence tokenizer then those sentences are concatenated.
+
+Output:
