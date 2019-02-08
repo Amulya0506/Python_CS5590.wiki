@@ -36,8 +36,10 @@ Take the Guess Number from user: GuessNum = int(input("Guess the Number:"))
 
 if GuessNum>x:
     print("Number is Greater")
+
 elif GuessNum<x:
     print("Number is Less")
+
 else:
     print("Number is PERFECT!!")
     break
