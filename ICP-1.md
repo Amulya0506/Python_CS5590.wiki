@@ -2,6 +2,7 @@
 
 **Program 1: To print the version**
 Use import sys
+
 print(sys.version)
 
 **Program 2a.Take the user first name and last name and then print it in reverse order**
