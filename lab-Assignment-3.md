@@ -25,24 +25,34 @@ Graph: number of iterations vs Accuracy:
 
 Set 1:
 Learning Rate: 0.01, Number of iteration = 250
+
 Outputs: 
+
 epoch:  245 loss: 0.803493 train_acc: 0.187500 test_acc: 0.150000
+
 epoch:  246 loss: 0.788997 train_acc: 0.187500 test_acc: 0.150000
+
 epoch:  247 loss: 0.759049 train_acc: 0.187500 test_acc: 0.150000
+
 epoch:  248 loss: 0.759992 train_acc: 0.187500 test_acc: 0.150000
+
 epoch:  249 loss: 0.746343 train_acc: 0.187500 test_acc: 0.150000
+
 epoch:  250 loss: 0.768922 train_acc: 0.187500 test_acc: 0.150000
 
 Set 2: 
 Learning Rate: 0.5, Number of iteration = 250
+
 epoch:  250 loss: 0.046807 train_acc: 1.000000 test_acc: 1.000000
 
 Set 3:
 Learning Rate:0.2
+
 epoch:  250 loss: 0.114095 train_acc: 1.000000 test_acc: 1.000000
 
 Set 4:
 Learning Rate:0.1
+
 epoch:  250 loss: 0.216514 train_acc: 1.000000 test_acc: 1.000000
 
 **We observed that with increase in the learning rate loss has decreased and accuracy increased.**
