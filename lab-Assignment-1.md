@@ -21,6 +21,7 @@ Longest Word: Calculates length of each word and gives the maximum length value
 Reversing words: Reverses each word in a list and joins all the words and converted into lower case
 
 Output: 
+![](https://github.com/Amulya0506/Python_CS5590/blob/master/Assignments/Lab%20Assignment%201/Documentation/Outputs/p2_output.png)
 
 **Task 3: Given a list of n number, write a Python program to find triplets in the list which gives the sum of zero.**
 
