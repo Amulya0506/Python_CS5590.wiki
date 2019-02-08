@@ -37,3 +37,15 @@ Python_class|web_class –> to find the union of the 2 sets
 Python_class^web_class –> to find the non-common values in both the sets
 
 Output:
+
+**Task 5: Hotel Reservation System (e.g. classes Room, Occupants, Employee etc.)**
+
+Occupant class to customer details who would like to reserve a room. Calculates the price depending on the type of room, number of rooms, number of people
+
+Code snippets:
+
+**Task 6: Using NumPy create random vector of size 15 having only Integers in the range 0-20. Write a program to find the most frequent item/value in the vector list.**
+
+bincount is used to count the number of occurrences of each value in array. Argmax is used to return the maximum
+
+Output:
