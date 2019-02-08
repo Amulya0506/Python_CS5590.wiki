@@ -12,6 +12,7 @@ Output:
 **Task 2: Write a Python function that accepts a sentence of words from user and display the following:**
 
 Code Snippet:
+![](https://github.com/Amulya0506/Python_CS5590/blob/master/Assignments/Lab%20Assignment%201/Documentation/Outputs/code2.png)
 
 Middle Words:Depending on the number of words in a sentence it prints the middle words. If the sentence has even number of words (by calculating length%2 ) it prints the 2 middle words and for odd length it one middle word.
 
