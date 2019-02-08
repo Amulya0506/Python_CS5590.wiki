@@ -36,6 +36,7 @@ Output:
 **Task 4: Consider the following scenario. You have a list of students who are attending class "Python" and another list of students who are attending class "Web Application". Find the list of students who are attending both the classes. Also find the list of students who are not common in both the classes. Print the both lists.**
 
 Code Snippet:
+![](https://github.com/Amulya0506/Python_CS5590/blob/master/Assignments/Lab%20Assignment%201/Documentation/Outputs/code4.png)
 
 Python_class|web_class –> to find the union of the 2 sets
 
