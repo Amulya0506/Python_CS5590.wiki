@@ -61,4 +61,5 @@ Output:
 
 bincount is used to count the number of occurrences of each value in array. Argmax is used to return the maximum
 ![](https://github.com/Amulya0506/Python_CS5590/blob/master/Assignments/Lab%20Assignment%201/Documentation/Outputs/code6.png)
+
 Output:
