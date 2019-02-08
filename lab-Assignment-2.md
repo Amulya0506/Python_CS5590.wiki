@@ -1,11 +1,12 @@
                                         Lab Assignment-2
 **Objective:**
-To predict the model using Linear Discriminant Analysis and differentiating Logistic Regression and Linear Discriminant Analysis.
-To implement SVM classification with Linear kernel and RBF kernel methods
-To implement lemmatization and bigram on text using NLTK
-To apply K nearest neighbor algorithm(KNN) and analyze the accuracy with change of amount of K
+**To predict the model using Linear Discriminant Analysis and differentiating Logistic Regression and Linear Discriminant Analysis.**
+**To implement SVM classification with Linear kernel and RBF kernel methods**
+**To implement lemmatization and bigram on text using NLTK**
+**To apply K nearest neighbor algorithm(KNN) and analyze the accuracy with change of amount of K**
 
 **Task 1: Linear Discriminant Analysis:**
+
 Code Snippet:
 
 Approach:
