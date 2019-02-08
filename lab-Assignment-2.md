@@ -43,6 +43,7 @@ Output:
 
 Code Snippet:
 ![](https://github.com/Amulya0506/Python_CS5590/blob/master/Assignments/Lab%20Assignment%202/Documentation/Screen%20Shots/ques3_code_ss.png)
+![](https://github.com/Amulya0506/Python_CS5590/blob/master/Assignments/Lab%20Assignment%202/Documentation/Screen%20Shots/ques3_code2_ss.png)
 
 Approach:
 
