@@ -55,6 +55,7 @@ Output:
 **Task 4: k nearest neighbor algorithm:**
 
 Code Snippet:
+![](https://github.com/Amulya0506/Python_CS5590/blob/master/Assignments/Lab%20Assignment%202/Documentation/Screen%20Shots/ques4_code_ss.png)
 
 Approach:
 
