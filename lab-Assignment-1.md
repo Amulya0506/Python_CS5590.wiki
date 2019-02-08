@@ -7,6 +7,7 @@ Code Snippet:
 Loops until the valid password is entered on given conditions
 
 Output:
+![](https://github.com/Amulya0506/Python_CS5590/blob/master/Assignments/Lab%20Assignment%201/Documentation/Outputs/part1_output.png)
 
 **Task 2: Write a Python function that accepts a sentence of words from user and display the following:**
 
