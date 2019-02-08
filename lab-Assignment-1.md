@@ -26,9 +26,9 @@ Output:
 **Task 3: Given a list of n number, write a Python program to find triplets in the list which gives the sum of zero.**
 
 Code Snippet:
+![](https://github.com/Amulya0506/Python_CS5590/blob/master/Assignments/Lab%20Assignment%201/Documentation/Outputs/code3.png)
 
 Takes the input list from the user. Defines the empty list ‘triplets’. Takes the first number from the list and loops in range of length of list. And then takes the second number from the list and 3rd number is selected if the sum of 3 becomes zero and print that triplet.
-
 
 Output: 
 
