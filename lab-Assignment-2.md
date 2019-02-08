@@ -16,6 +16,7 @@ I have considered iris data set available in scikit-learn library. Iris has 3 la
 Both Logistic regression, Linear Discriminant Analysis are appropriate for linear classification technique, i.e. models associated with linear boundaries between the groups. Logistic regression is a classification algorithm limited to only two-class classification problems. It is often used when we aren’t even interested in categorization but in getting the probability ratios for each variable. If you have more than two classes then Linear Discriminant Analysis is the preferred linear classification technique. In the case of iris data set, it has 3 classes.
 
 Output:
+![](https://github.com/Amulya0506/Python_CS5590/blob/master/Assignments/Lab%20Assignment%202/Documentation/Screen%20Shots/ques1_op_ss.png)
 
 **Task 2: Support Vector Machine classification:**
 
