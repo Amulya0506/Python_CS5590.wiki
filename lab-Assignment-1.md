@@ -31,6 +31,7 @@ Code Snippet:
 Takes the input list from the user. Defines the empty list ‘triplets’. Takes the first number from the list and loops in range of length of list. And then takes the second number from the list and 3rd number is selected if the sum of 3 becomes zero and print that triplet.
 
 Output: 
+![](https://github.com/Amulya0506/Python_CS5590/blob/master/Assignments/Lab%20Assignment%201/Documentation/Outputs/program3_output.png)
 
 **Task 4: Consider the following scenario. You have a list of students who are attending class "Python" and another list of students who are attending class "Web Application". Find the list of students who are attending both the classes. Also find the list of students who are not common in both the classes. Print the both lists.**
 
