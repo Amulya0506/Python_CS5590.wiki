@@ -44,6 +44,7 @@ Python_class^web_class –> to find the non-common values in both the sets
 
 Output:
 ![](https://github.com/Amulya0506/Python_CS5590/blob/master/Assignments/Lab%20Assignment%201/Documentation/Outputs/program4_output.png)
+![](https://github.com/Amulya0506/Python_CS5590/blob/master/Assignments/Lab%20Assignment%201/Documentation/Outputs/program4_output2.png)
 
 **Task 5: Hotel Reservation System (e.g. classes Room, Occupants, Employee etc.)**
 
