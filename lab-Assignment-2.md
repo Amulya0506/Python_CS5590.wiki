@@ -52,6 +52,7 @@ KNN is supervised learning algorithms. The accuracy depends on the k value. A sm
 Output:
 
 References:
+
 http://scikit-learn.org .
 
 https://www.kdnuggets.com/2016/06/select-support-vector-machine-kernels.html
