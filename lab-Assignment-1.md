@@ -60,5 +60,5 @@ Output:
 **Task 6: Using NumPy create random vector of size 15 having only Integers in the range 0-20. Write a program to find the most frequent item/value in the vector list.**
 
 bincount is used to count the number of occurrences of each value in array. Argmax is used to return the maximum
-
+![](https://github.com/Amulya0506/Python_CS5590/blob/master/Assignments/Lab%20Assignment%201/Documentation/Outputs/code6.png)
 Output:
