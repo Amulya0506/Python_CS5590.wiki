@@ -2,6 +2,7 @@
 **Task 1: Password validation for Web Application login: Following are the criteria for valid password a. The password length should be in range 6-16 characters b. Should have at least one number c. Should have at least one special character in [$@!*] d. Should have at least one lowercase and at least one uppercase character**
 
 Code Snippet:
+![](https://github.com/Amulya0506/Python_CS5590/blob/master/Assignments/Lab%20Assignment%201/Documentation/Outputs/code1.png)
 
 Loops until the valid password is entered on given conditions
 
