@@ -8,6 +8,7 @@ Loops until the valid password is entered on given conditions
 Output:
 
 **Task 2: Write a Python function that accepts a sentence of words from user and display the following:**
+
 Code Snippet:
 
 Middle Words:Depending on the number of words in a sentence it prints the middle words. If the sentence has even number of words (by calculating length%2 ) it prints the 2 middle words and for odd length it one middle word.
@@ -15,5 +16,14 @@ Middle Words:Depending on the number of words in a sentence it prints the middle
 Longest Word: Calculates length of each word and gives the maximum length value
 
 Reversing words: Reverses each word in a list and joins all the words and converted into lower case
+
+Output: 
+
+**Task 3: Given a list of n number, write a Python program to find triplets in the list which gives the sum of zero.**
+
+Code Snippet:
+
+Takes the input list from the user. Defines the empty list ‘triplets’. Takes the first number from the list and loops in range of length of list. And then takes the second number from the list and 3rd number is selected if the sum of 3 becomes zero and print that triplet.
+
 
 Output: 
