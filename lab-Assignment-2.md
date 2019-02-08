@@ -40,3 +40,22 @@ Approach:
 Imported the required resources from NLTK to perform NLP operations. Read the input text from file ‘input.txt’. For lemmatizing, tokenize the text into words and then apply lemmatize on each word. Applied the bigram on the input text. Calculated the bigram frequency using Counter() function. Top five bigrams are retrieved using most_common(). To retrieve sentences with most repeated bigrams list, if the word from most repeated bigrams present in for each sentence in sentence tokenizer then those sentences are concatenated.
 
 Output:
+
+**Task 4: k nearest neighbor algorithm:**
+
+Code Snippet:
+
+Approach:
+
+KNN is supervised learning algorithms. The accuracy depends on the k value. A small value for K provides the most flexible fit. The boundary becomes smoother with increasing value of K. Below is the accuracy curve for k range 1-50. From the below graph we can say that the optimal k value is in range of 5-25. Therefore we can find the best k value by validate error curve.
+
+Output:
+
+References:
+http://scikit-learn.org .
+
+https://www.kdnuggets.com/2016/06/select-support-vector-machine-kernels.html
+
+http://scikit-learn.org/stable/auto_examples/svm/plot_iris.html
+
+https://stackoverflow.com
