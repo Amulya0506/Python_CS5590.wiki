@@ -1,1 +1,19 @@
                                             Lab Assignment-1
+**Task 1: Password validation for Web Application login: Following are the criteria for valid password a. The password length should be in range 6-16 characters b. Should have at least one number c. Should have at least one special character in [$@!*] d. Should have at least one lowercase and at least one uppercase character**
+
+Code Snippet:
+
+Loops until the valid password is entered on given conditions
+
+Output:
+
+**Task 2: Write a Python function that accepts a sentence of words from user and display the following:**
+Code Snippet:
+
+Middle Words:Depending on the number of words in a sentence it prints the middle words. If the sentence has even number of words (by calculating length%2 ) it prints the 2 middle words and for odd length it one middle word.
+
+Longest Word: Calculates length of each word and gives the maximum length value
+
+Reversing words: Reverses each word in a list and joins all the words and converted into lower case
+
+Output: 
