@@ -15,3 +15,16 @@ I have considered iris data set available in scikit-learn library. Iris has 3 la
 Both Logistic regression, Linear Discriminant Analysis are appropriate for linear classification technique, i.e. models associated with linear boundaries between the groups. Logistic regression is a classification algorithm limited to only two-class classification problems. It is often used when we aren’t even interested in categorization but in getting the probability ratios for each variable. If you have more than two classes then Linear Discriminant Analysis is the preferred linear classification technique. In the case of iris data set, it has 3 classes.
 
 Output:
+
+**Task 2: Support Vector Machine classification:**
+
+Code Snippet:
+
+Approach:
+
+Iris data set is chosen from scikit learn. Partitioned the data as 80% train data and 20% test data. Applied linear kernel and RBF kernel classification. Trained the model using both linear and RBF and then predicted the test values based on training models. Accuracy is calculated.
+
+Accuracy for Linear kernel is 100% whereas for RBF kernel is 96.66%. It is noted that accuracy is high for Linear kernel.
+As the data is linearly separated for iris dataset using linear kernel.
+
+ Linear kernel SVM is a parametric model, an RBF kernel SVM is not. Accuracy depends on type of dataset and size of data. Also analyzed accuracy for digits data set. Accuracy for digits dataset using Linear kernel is 99.16% whereas using RBF kernel is 43.61%.
