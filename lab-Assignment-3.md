@@ -70,6 +70,8 @@ epoch:  250 loss: 0.216514 train_acc: 1.000000 test_acc: 1.000000
 
 **Tensor Graph:**
 
+![](https://github.com/Amulya0506/Python_CS5590/blob/master/Assignments/Lab%20Assignment-3/outputs/p1_tensorgraph.png)
+
 **Task 2:Word Embedding**
 
 Code Snippet:
