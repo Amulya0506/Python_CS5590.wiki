@@ -76,6 +76,10 @@ epoch:  250 loss: 0.216514 train_acc: 1.000000 test_acc: 1.000000
 
 Code Snippet:
 
+![](https://github.com/Amulya0506/Python_CS5590/blob/master/Assignments/Lab%20Assignment-3/outputs/p2_code1.png)
+
+
+
 Approach:
 
 We have taken English Wikipedia dataset enwik9 (http://mattmahoney.net/dc/enwik9.zip) of size 1,000,000,000 bytes. In the above code we considered only 10000 bytes. We have calculated the Average loss for different step sizes, Learning rate, window size, embedding size, vocabulary size, number of iterations.
