@@ -11,6 +11,8 @@ To plot the tensor graph in TensorBoard
 
 Code Snippet:
 
+![](https://github.com/Amulya0506/Python_CS5590/blob/master/Assignments/Lab%20Assignment-3/outputs/p1_code1.png)
+
 Approach:
 
 We considered the csv dataset with two labels ‘Iris-setosa’, ‘Iris-versicolor’ and has four features. Defined the placeholders initially and feed the data in session run. Defined weights with [4,1] dimension. Since it has two classes it’s a binary logistic regression. To map predicted values to probabilities, we use the sigmoid function and we use sigmoid cross-entropy cost function. To minimize the loss, we used GradientDescentOptimizer. We segmented the data for training and testing. Finally calculated the loss and accuracy of test data for each iteration.
