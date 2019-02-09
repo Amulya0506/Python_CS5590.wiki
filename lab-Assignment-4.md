@@ -75,6 +75,8 @@ It consists of 60000 images and 10 classes i.e. 6000 images per class. There are
 
 Code Snippet:
 
+![](https://github.com/Amulya0506/Python_CS5590/blob/master/Assignments/Lab%20Assignment-4/documentation/prog3_code.png)
+
 Output
 
 Hyperparameters:
