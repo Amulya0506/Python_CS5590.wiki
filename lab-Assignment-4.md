@@ -79,6 +79,8 @@ Code Snippet:
 
 Output
 
+![](https://github.com/Amulya0506/Python_CS5590/blob/master/Assignments/Lab%20Assignment-4/documentation/prog4_1.png)
+
 Hyperparameters:
 
 Learning rate= 0.1
