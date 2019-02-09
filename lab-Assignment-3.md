@@ -20,7 +20,7 @@ We considered the csv dataset with two labels ‘Iris-setosa’, ‘Iris-versico
 
 Output for set: Learning rate: 0.3, batch size = 50
 
-https://github.com/Amulya0506/Python_CS5590/blob/master/Assignments/Lab%20Assignment-3/outputs/p1_output1.png
+![](https://github.com/Amulya0506/Python_CS5590/blob/master/Assignments/Lab%20Assignment-3/outputs/p1_output1.png)
 
 Graph: number of iterations vs Accuracy:
 
