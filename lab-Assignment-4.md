@@ -43,6 +43,8 @@ RNN Model
 
 Two stack LTSM:
 
+![](https://github.com/Amulya0506/Python_CS5590/blob/master/Assignments/Lab%20Assignment-4/documentation/prog2_text_rnn_code2.png)
+
 Output
 
 Tensor graph
