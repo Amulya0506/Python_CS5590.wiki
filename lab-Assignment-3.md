@@ -110,7 +110,7 @@ Average loss at step  400 :  30.05541326522827
 
 Set 3: 
 
-Learning rate =0.01, window size=128, embedding size=150, number of steps=5000, vocabulary_size=5000
+![](https://github.com/Amulya0506/Python_CS5590/blob/master/Assignments/Lab%20Assignment-3/outputs/das.png)
 
 Average loss at step  0 :  160.82130432128906
 
