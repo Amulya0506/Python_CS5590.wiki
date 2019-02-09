@@ -24,6 +24,7 @@ Output
 
 Accuracy & Loss values by tuning the hyper parameters:
 
+![](https://github.com/Amulya0506/Python_CS5590/blob/master/Assignments/Lab%20Assignment-4/documentation/prog1_text_cnn_output2.png)
 
 tensor graph
 
