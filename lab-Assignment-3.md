@@ -80,7 +80,7 @@ Code Snippet:
 
 ![](https://github.com/Amulya0506/Python_CS5590/blob/master/Assignments/Lab%20Assignment-3/outputs/p2_code2.png)
 
-
+![](https://github.com/Amulya0506/Python_CS5590/blob/master/Assignments/Lab%20Assignment-3/outputs/p2_code3.png)
 
 
 Approach:
