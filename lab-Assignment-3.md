@@ -77,6 +77,8 @@ We have taken English Wikipedia dataset enwik9 (http://mattmahoney.net/dc/enwik9
 
 Set 1: 
 
+Learning rate =0.6, window size=64, embedding size=160, number of steps=500
+
 Average loss at step  100 :  36.610012084960935
 
 Average loss at step  200 :  88.56226031494141
@@ -87,7 +89,9 @@ Average loss at step  400 :  163.37515657806395
 
 Set 2: 
 
- Average loss at step  100 :  14.58709525680542
+Learning rate =0.2, window size=64, embedding size=160, number of steps=500
+
+Average loss at step  100 :  14.58709525680542
 
 Average loss at step  200 :  16.726716236114502
 
@@ -96,6 +100,8 @@ Average loss at step  300 :  30.201695640563965
 Average loss at step  400 :  30.05541326522827
 
 Set 3: 
+
+Learning rate =0.01, window size=128, embedding size=150, number of steps=5000, vocabulary_size=5000
 
 Average loss at step  0 :  160.82130432128906
 
@@ -108,6 +114,8 @@ Average loss at step  3000 :  27.4516791870594
 Average loss at step  4000 :  26.50844745385647
 
 Set 4: 
+
+Learning rate =0.01, window size=128, embedding size=150, number of steps=5000, vocabulary_size=10000
 
  Average loss at step  0 :  214.52487182617188
 
