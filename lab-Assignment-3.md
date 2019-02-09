@@ -24,6 +24,8 @@ Output for set: Learning rate: 0.3, batch size = 50
 
 Graph: number of iterations vs Accuracy:
 
+![](https://github.com/Amulya0506/Python_CS5590/blob/master/Assignments/Lab%20Assignment-3/outputs/p1_graph.png)
+
 **Observations:**
 
 **Hyperparameters Sets:**
