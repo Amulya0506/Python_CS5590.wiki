@@ -124,7 +124,7 @@ Average loss at step  4000 :  26.50844745385647
 
 Set 4: 
 
-Learning rate =0.01, window size=128, embedding size=150, number of steps=5000, vocabulary_size=10000
+![](https://github.com/Amulya0506/Python_CS5590/blob/master/Assignments/Lab%20Assignment-3/outputs/c.png)
 
  Average loss at step  0 :  214.52487182617188
 
