@@ -147,6 +147,8 @@ Average loss at step  3000 :  43.06332559394836
 
 Tensor Graph:
 
+![](https://github.com/Amulya0506/Python_CS5590/blob/master/Assignments/Lab%20Assignment-3/outputs/p2_tensorgraph.png)
+
 Datasets:
 
 http://mattmahoney.net/dc/enwik9.zip
