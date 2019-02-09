@@ -124,3 +124,5 @@ Average loss at step  1000 :  117.42454052257538
 Average loss at step  2000 :  67.43449500823021
 
 Average loss at step  3000 :  43.06332559394836
+
+**We observed that with increase in vocabulary size loss is increasing. With Vocabulary size: 10000, loss is 43.06 whereas with the same set of hyper parameters with vocabulary size: 5000, loss is 26.5. With increase in learning rate and increase in window size the loss is increasing.**
