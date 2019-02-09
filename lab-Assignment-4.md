@@ -24,6 +24,7 @@ Output
 
 Accuracy & Loss values by tuning the hyper parameters:
 
+
 tensor graph
 
 **Task 2: Implementing text classification using RNN model:**
