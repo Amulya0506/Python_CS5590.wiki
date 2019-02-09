@@ -13,9 +13,6 @@ Used polarity dataset with has 1000 positive and 1000 negative processed reviews
 
 Code Snippet:
 
-RNN Model:
-![](https://github.com/Amulya0506/Python_CS5590/blob/master/Assignments/Lab%20Assignment-4/documentation/prog1_train_rnn_code.png)
-
 CNN Model:
 
 ![](https://github.com/Amulya0506/Python_CS5590/blob/master/Assignments/Lab%20Assignment-4/documentation/prog1_1.png)
