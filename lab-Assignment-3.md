@@ -98,7 +98,7 @@ Average loss at step  400 :  163.37515657806395
 
 Set 2: 
 
-Learning rate =0.2, window size=64, embedding size=160, number of steps=500
+![](https://github.com/Amulya0506/Python_CS5590/blob/master/Assignments/Lab%20Assignment-3/outputs/p2_set2.png)
 
 Average loss at step  100 :  14.58709525680542
 
