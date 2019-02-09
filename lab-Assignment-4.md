@@ -49,6 +49,8 @@ Output
 
 Tensor graph
 
+![](https://github.com/Amulya0506/Python_CS5590/blob/master/Assignments/Lab%20Assignment-4/documentation/Screenshot%20(18)%20(1).png)
+
 **Task 3: Comparing the results of CNN & RNN models:**
 
 We used polarity dataset with has 1000 positive and 1000 negative processed reviews on movies http://www.cs.cornell.edu/people/pabo/movie-review-data/ for both the models for text classification
