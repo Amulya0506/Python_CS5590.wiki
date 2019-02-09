@@ -86,7 +86,7 @@ We have taken English Wikipedia dataset enwik9 (http://mattmahoney.net/dc/enwik9
 
 Set 1: 
 
-Learning rate =0.6, window size=64, embedding size=160, number of steps=500
+![](https://github.com/Amulya0506/Python_CS5590/blob/master/Assignments/Lab%20Assignment-3/outputs/p2_set1.png)
 
 Average loss at step  100 :  36.610012084960935
 
