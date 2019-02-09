@@ -30,6 +30,8 @@ Accuracy & Loss values by tuning the hyper parameters:
 
 tensor graph
 
+![](https://github.com/Amulya0506/Python_CS5590/blob/master/Assignments/Lab%20Assignment-4/documentation/text_CNN_tensor.png)
+
 **Task 2: Implementing text classification using RNN model:**
 
 Code Snippet:
